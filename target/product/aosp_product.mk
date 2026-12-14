@@ -36,3 +36,6 @@ PRODUCT_PACKAGES += \
     preinstalled-packages-platform-aosp-product.xml \
     ThemePicker \
 
+
+# GraphiumOS packages, included in every product that inherits this file
+$(call inherit-product-if-exists, vendor/graphium/config/common.mk)
